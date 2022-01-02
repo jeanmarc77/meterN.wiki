@@ -3,6 +3,7 @@
 ##    It involve to know a bit of technical and software knowledge.
 
 # Material :
+![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/Leonardo.jpg)
 
 Now i will explain how to monitor electric, gas and water meters using simples 'pulse' sensors. For the interface, you'd be fine to use an Arduino. This platform have the avantage to be cheap, simple, open-sourced and you'll be able to find many sort of sensors that'll surely fits your needs.
 
@@ -11,7 +12,9 @@ If you own any electric production system you will need an additional meter on t
 Since years, i've been using a Eastron's SDM meter that have a RS-485 interface, there are cheap, precise and more convenient.
 
  Modifying your electrical installation need to be done by a qualified person. I am not joking on that, it involve high-voltage that can cause serious damage for you or to your house !
+
 ![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/irsensor.jpg)
+
 For the gas meter, i used a cheap IR barrier sensor to detect the reflective part on the hole of the 6 digit (It may be sometimes in the 9 or in the 0). Adjusting the potentiometer to the good sensitivity was a game of patience !..
 Though, i faced many issues with this method, especially when the temperature rise the resistor vary and lead to false pulses. Also i got sometimes wrong pulses if there was sunlight reflecting the sensor.
 
@@ -31,6 +34,8 @@ The Arduino board must be dedicated to counting. The Leonardo have 4 hardware in
 When the interrupt detect a pulse, it stop the current code to do something more important: counting! Each interrupt have also priority, the lower the interrupt number, the higher the priority.
 Your faster meter must then be on int. 0 and i will use it for an electrical meter. Beware the int. number don't correspond to the pin number.
 
+![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/circuit.png)
+
 For the gas meter, the pulses are slows, i then use a digital input to measure valid pulse time's width.
 
 If you use a open contact circuit like an S0 output, you need to put a pulldown resistor. If you don't, your cable will behave as an antenna and the arduino is sensible enough to detect really low voltage level.
@@ -42,6 +47,9 @@ The 'poolmeters.ino' code detect the interrupt count falling edges for an electr
 Some pulses may not be perfect and since the arduino is fast enough, it may detect several falling edges in a one. One trick is to use a RC circuit or, simplier, detect the pulses larger than a certain time. An electric meter pulses are around 50ms large, i put a 30ms threshold.
 If your sensor is noisy, like my reed switch for water pulses is, you also may use an opto-isolator or a schmitt trigger to filter signals.
 You've understand the hardest part ! Now, all it need is to communicate, the output format understable by meterN is describe in the how-to.
+
+![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/fallingedges.png)
+![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/4n25.png)
 
 # The Main pooling :
 
