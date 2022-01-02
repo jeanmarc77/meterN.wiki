@@ -15,7 +15,7 @@ It will show an instantaneous value (eg: Liter per minute, Watt, ..) or it could
 
 # But wait, we need to speak a common language first !
 
-The output format of the communication(s) application(s) must respect JSON format or the IEC 62056 data set structure, that look scary but it is quite simple :
+The output format of the communication(s) application(s) must respect JSON format or the [IEC 62056 data set structure](http://en.wikipedia.org/wiki/IEC_62056), that look scary but it is quite simple :
  
 ID(VALUE*UNIT)
 
