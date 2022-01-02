@@ -11,7 +11,7 @@ If you own any electric production system you will need an additional meter on t
 Since years, i've been using a Eastron's SDM meter that have a RS-485 interface, there are cheap, precise and more convenient.
 
  Modifying your electrical installation need to be done by a qualified person. I am not joking on that, it involve high-voltage that can cause serious damage for you or to your house !
-
+![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/irsensor.jpg)
 For the gas meter, i used a cheap IR barrier sensor to detect the reflective part on the hole of the 6 digit (It may be sometimes in the 9 or in the 0). Adjusting the potentiometer to the good sensitivity was a game of patience !..
 Though, i faced many issues with this method, especially when the temperature rise the resistor vary and lead to false pulses. Also i got sometimes wrong pulses if there was sunlight reflecting the sensor.
 
