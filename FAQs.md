@@ -1,4 +1,3 @@
-# FAQ
 ## What's meterN requirements ?
 It just need a web server and PHP, no databases are needed. The calendar and curl extensions have to be enable in php.
 
@@ -34,22 +33,3 @@ You can also use the Pushover or Telegram service to received instant notificati
 ## Can i submit code or participate to the project ?
 Sure, the code and the UI should respect the principle : Simple while powerfull.
 That mean simple to admin and to use, light-weight, fast, clean UI, less is more, etc..
-
-# Help :
-## How to start meterN on boot ?
-Edit your /etc/rc.local file and add the line: /usr/bin/curl http://localhost/metern/scripts/bootmn.php
-If you use systemd: Download 'metern.service' and put it in /etc/systemd/system then type : systemctl enable metern
-
-## The 'Test command' or 'Test live command' don't return anything
-- meterN run as http user, you'll need to grant the access to your communication app(s) : chmod a+x your_app(s)
-- Usually, there is problem to access the communication ports (/dev/ttyACM* /dev/ttyUSB*) as http user
-So, first go in the debug page (debug.php) check what is your webserver's user next to whoami. It's often 'http' but it might be 'www' or something else.
-The peripherals are usually owned by the uucp group, add your user: useradd -G uucp http
-Then verifiy with : groups http
-
-## The 'Test command' or 'Test live command' return something but show "is not valid"
-Make sure you respect the good dataset format.
-
-## I still can't get it to work or something still wrong
-You could enable debug mode and restart, then check what the error log returns in the debugger. It usually contain many hints of what goes wrong.
-Please, always test your communication alone and make sure it is reliable before starting mN.
