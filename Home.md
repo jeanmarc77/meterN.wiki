@@ -5,7 +5,7 @@
 * [mN HTTP authentication](https://youtu.be/rhAc37KrOtE)<br>
 * [mN Decommissioning](https://youtu.be/SVyPrjPhZVY)<br>
 
-## Some screenshots :
+## Some screenshots
 ![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/mN/00_index.png)
 ![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/mN/01_detail1.png)
 ![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/mN/02_detail2.png)
