@@ -9,7 +9,7 @@ Now i will explain how to monitor electric, gas and water meters using simples '
 
 If you own any electric production system you will need an additional meter on the consommation side. If you choose a pulse counter, choose one that have a S0 output that output a pulse per Wh or more.
 
-Since years, i've been using a Eastron's SDM meter that have a RS-485 interface, there are cheap, precise and more convenient.
+Since years, i've been using a Eastron's SDM meter that have a RS-485 interface, they're cheap, precise and more convenient.
 
  Modifying your electrical installation need to be done by a qualified person. I am not joking on that, it involve high-voltage that can cause serious damage for you or to your house !
 
