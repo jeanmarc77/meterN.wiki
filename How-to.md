@@ -44,7 +44,7 @@ When you'll start the admin. interface (see the tour), you had to set :
 - A meterID corresponding to your meter dataset ID eg: elect
 - A 'Main pooling' command for the communication application that return a quantity value. eg: elect(10923\*Wh)
 - A precision value. It's the meter's resolution, the numbers behind the unity. eg: 3 for a 0.001m³ accuracy
-- A pass-over value, it's the value up to where the counter can count until it return to zero. It can be disabled by putting it to zero, you counter will always increase then.
+- A pass-over value, it's the value up to where the counter can count until it return to zero. It can be disabled by putting it to zero, your counter should always increase then.
 - The dashboard pooling, it's where the (non mandatory) live values will be shown :
 Outputs eg: elect(256\*W), boiler(on\*) or even boiler(\<font color\=\"\#228B22\"\>On\<\/font>\*x\) if you wish some colors
 
