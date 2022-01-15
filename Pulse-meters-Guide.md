@@ -9,16 +9,17 @@ Now i will explain how to monitor electric, gas and water meters using simples '
 
 If you own any electric production system you will need an additional meter on the consommation side. If you choose a pulse counter, choose one that have a S0 output that output a pulse per Wh or more.
 
-Since years, i've been using a Eastron's SDM meter that have a RS-485 interface, they're cheap, precise and more convenient.
+But, since years i've been using a Eastron's SDM meter that have a RS-485 interface, they're cheap, precise and more convenient.
 
- Modifying your electrical installation need to be done by a qualified person. I am not joking on that, it involve high-voltage that can cause serious damage for you or to your house !
+Modifying your electrical installation need to be done by a qualified person. I am not joking on that, it involve high-voltage that can cause serious damage for you or to your house !
 
 ![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/irsensor.jpg)
 
 For the gas meter, i used a cheap IR barrier sensor to detect the reflective part on the hole of the 6 digit (It may be sometimes in the 9 or in the 0). Adjusting the potentiometer to the good sensitivity was a game of patience !..
 Though, i faced many issues with this method, especially when the temperature rise the resistor vary and lead to false pulses. Also i got sometimes wrong pulses if there was sunlight reflecting the sensor.
 
-Then i found a really sensitive hall sensor that detect the magnet and perfectly fit my need, the Allegro A3213EUA-T or A3214. This one are precise, it can detect both polarization (North/South) and my counter don't drift anymore !
+Then i found a really sensitive hall sensor that detect the magnet and perfectly fit my need: the Allegro A3213EUA-T or A3214. This one are precise, it can detect both polarization (North/South) and my counter don't drift anymore !
+![A3213](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/mN/A3213.png)
 
 For the water meter, i use a sensible and expensive (cough) reed-switch buyed to my water distribution provider.
 
