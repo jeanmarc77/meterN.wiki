@@ -12,7 +12,7 @@ Then verifiy with : groups http
 ## The 'Test command' or 'Test live command' return something but show "is not valid"
 Make sure you respect the good dataset format.
 
-## How to permit communication app
+## How to permit using communication app in mN ?
 Edit config/allowed_comapps.php, add an entry into $ALLWDCMD array. (e.g. $ALLWDCMD[0] = 'my_comapp';)
 
 ## I still can't get it to work or something still wrong
