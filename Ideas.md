@@ -1,6 +1,9 @@
 in bulk :
 
 * make a elect battery 'storage' type + flow in dash board .
+* Battery "storage" 2 types 'battery charge' & 'battery discharge' with non-mandatory main counter pooling
+* GET method detailed.php?meter={%221%22:true,%222%22:true,%223%22:true,%224%22:true,%225%22:false,%226%22:false,%227%22:false}&date2=1600300800000
+same for detailed and comparison.
 * triphased live cmd for each ph
 * fix script for corrupted csv
 * remove $previous['prevEXPself'] in houseenergy
