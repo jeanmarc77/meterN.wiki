@@ -16,5 +16,6 @@ Make sure you respect the good dataset format.
 Edit config/allowed_comapps.php, add an entry into $ALLWDCMD array. (e.g. $ALLWDCMD[0] = 'my_comapp';)
 
 ## I still can't get it to work or something still wrong
+Use the latest release and always test your your communications apps alone and make sure it is reliable before starting mN.
 You could enable debug mode and restart, then check what the error log returns in the debugger. It usually contain many hints of what goes wrong.
-Please, always test your communication alone and make sure it is reliable before starting mN.
+Please only use github's issues for bugs and enhancements.
