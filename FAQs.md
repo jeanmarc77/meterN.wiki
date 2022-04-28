@@ -14,7 +14,7 @@ Yes but Highcharts, the javascript charting library bundled in this package is f
 Check the 'How-to' page. And if you make an com.app for meterN, share your code =)
 
 ## How to update ?
-Use the updater and follow the procedure. You may also : Stop meterN, remove everything but keep a copy of "data" & "config" directories. Extract the latest archive on your web server's folder. (tar -xzvf metern*.tar.gz) Import your previous "data" & "config" directories. Then, go into the administration.
+Use the updater and follow the procedure. You may also : Stop meterN, remove everything but keep a copy of "data" & "config" directories. Extract the latest archive on your web server's folder. (tar -xzvf metern*.tar.gz) Import your previous "data" & "config" directories. Then, go into the administration.<br>
 eg : Stop mN then<br>
 cd /var/www/<br>
 sudo mkdir metern_backup<br>
