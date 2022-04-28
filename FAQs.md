@@ -16,7 +16,6 @@ Check the 'How-to' page. And if you make an com.app for meterN, share your code 
 ## How to update ?
 Use the updater and follow the procedure. You may also : Stop meterN, remove everything but keep a copy of "data" & "config" directories. Extract the latest archive on your web server's folder. (tar -xzvf metern*.tar.gz) Import your previous "data" & "config" directories. Then, go into the administration.
 eg : Stop mN then
-`
 cd /var/www/
 sudo mkdir metern_backup
 sudo mv /var/www/metern/ /var/www/metern_backup/
@@ -26,7 +25,6 @@ sudo rm metern1.2.3.2.tar.gz
 sudo cp -rp /var/www/metern_backup/data /var/www/metern/data
 sudo cp -rp /var/www/metern_backup/config /var/www/metern/config
 sudo chown -R www-data:www-data /var/www/metern/
-`
 
 ## Can i assign a meter number to another one?
 You can decommission a meter, it allow to reassign a meter to another one.
