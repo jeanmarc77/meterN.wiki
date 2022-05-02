@@ -6,8 +6,8 @@ If you use systemd: Download 'metern.service' and put it in /etc/systemd/system 
 - meterN run as http user, you'll need to grant the access to your communication app(s) : chmod a+x your_app(s)<br>
 - Usually, there is problem to access the communication ports (/dev/ttyACM* /dev/ttyUSB*) as http user<br>
 So, first go in the debug page (debug.php) check what is your webserver's user next to whoami. It's often 'http' but it might be 'www' or something else.<br>
-The peripherals are usually owned by the uucp group, add your user: useradd -G uucp http<br>
-Then verifiy with : groups http<br>
+The peripherals are usually owned by the uucp group, add your user: `useradd -G uucp http`<br>
+Then verifiy with : `groups http`<br>
 
 ## The 'Test command' or 'Test live command' return something but show "is not valid"
 Make sure you respect the good dataset format.
