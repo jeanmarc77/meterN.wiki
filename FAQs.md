@@ -8,7 +8,7 @@ Not right now. The code will certainly need some minors tweaks to make it work. 
 meterN is released under the GNU GPLv3 license (General Public License)
 
 ## So, it's free ?
-Yes but Highcharts, the javascript charting library bundled in this package is free for non-commercial use only.
+Yes but Highcharts, the javascript charting library used in this package is free for non-commercial use only.
 
 ## What is the format meterN understand ?
 Check the 'How-to' page. And if you make an com.app for meterN, share your code =)
