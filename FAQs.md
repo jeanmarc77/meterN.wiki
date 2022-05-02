@@ -1,5 +1,5 @@
 ## What's meterN requirements ?
-It just need a web server and PHP, no databases are needed. The calendar and curl extensions have to be enable in php.
+It just need a web server and PHP, no databases are needed. The calendar, json and curl extensions have to be enable in php. Your webserver must allow HTTP authentication
 
 ## Will meterN work with Windows ?
 Not right now. The code will certainly need some minors tweaks to make it work. Contact me if you plan to run meterN on this platform.
