@@ -17,7 +17,7 @@ It will show an instantaneous value (eg: Liter per minute, Watt, ..) or it could
 
 The output format of the communication(s) application(s) must respect JSON format or the [IEC 62056 data set structure](http://en.wikipedia.org/wiki/IEC_62056), that look scary but it is quite simple :
  
-ID(VALUE*UNIT)
+`ID(VALUE*UNIT)`
 
 It is the same format used in, the better know, "P1 interface" a communication interface available in some smart meters for local communication utility use.
  
@@ -32,7 +32,7 @@ tarif(cheap\*Wh)<br>
 battery(charging\*Wh)
 
 ## Important notes :
-- meterN need to get the values without any unit prefix. eg: elect(39464\*Wh) is valid. elect(39.464\*kWh) is not.
+- meterN need to get the values without any unit prefix. eg: `elect(39464\*Wh)` is valid. `elect(39.464\*kWh)` is not.
 - For decimal values, only points (not commas) shall be used
 - Front "(" and rear ")" boundary characters are needed as well as the separator character "*" between value and unit
 - The meter counter can't reset to 0 (eg. after a surge), it should always increase until it pass-over.
@@ -46,7 +46,7 @@ When you'll start the admin. interface (see the tour), you had to set :
 - A precision value. It's the meter's resolution, the numbers behind the unity. eg: 3 for a 0.001m³ accuracy
 - A pass-over value, it's the value up to where the counter can count until it return to zero. It can be disabled by putting it to zero, your counter should always increase then.
 - The dashboard pooling, it's where the (non mandatory) live values will be shown :
-Outputs eg: elect(256\*W), boiler(on\*) or even boiler(\<font color\=\"\#228B22\"\>On\<\/font>\*x\) if you wish some colors
+Outputs eg: `elect(256\*W)`, `boiler(on\*)` or even `boiler(\<font color\=\"\#228B22\"\>On\<\/font>\*x\)` if you wish some colors
 
 # House's electrical consumption and production
 
