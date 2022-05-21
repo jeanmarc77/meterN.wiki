@@ -31,4 +31,4 @@ Edit config/allowed_comapps.php, add an entry into $ALLWDCMD array. (e.g. $ALLWD
 ## I still can't get it to work or something still wrong
 Use the latest release and always test your your communications apps alone and make sure it is reliable before starting mN.<br>
 You could enable debug mode and restart, then check what the error log returns in the debugger. It usually contain many hints of what goes wrong.<br>
-Please only use github's issues for mN's bugs and enhancements, not purely related about communication app.
+Please only use github's issues for mN's bugs and enhancements, not purely related about communication app or help, sorry i don't have much time for that..
