@@ -4,7 +4,6 @@ in bulk :
 * admin : Battery "storage" 2 types 'battery charge' & 'battery discharge' with non-mandatory main counter pooling
 * detailed/comparison : GET method detailed.php?meter={%221%22:true,%222%22:true,%223%22:true,%224%22:true,%225%22:false,%226%22:false,%227%22:false}&date2=1600300800000
 * triphased live cmd for each ph
-* debug : fix script for corrupted csv
 * comapp : remove $previous['prevEXPself'] in houseenergy
 * admin : new type fuel,wind
 * debug : com tester
