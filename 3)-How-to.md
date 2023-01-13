@@ -33,8 +33,9 @@ battery(charging\*Wh)
 
 ## Important notes :
 - meterN need to get the values without any unit prefix. eg: `elect(39464*Wh)` is valid. `elect(39.464*kWh)` is not.
-- For decimal values, only points (not commas) shall be used
-- Front "(" and rear ")" boundary characters are needed as well as the separator character "*" between value and unit
+- A 'W per hour' precision is required for electrical meters.
+- For decimal values, only points (not commas) shall be used.
+- Front "(" and rear ")" boundary characters are needed as well as the separator character "*" between value and unit.
 - The meter counter can't reset to 0 (eg. after a surge), it should always increase until it pass-over.
 
 # Now than you've understand how meterN discuss with a communication application, you are ready to set-up !
