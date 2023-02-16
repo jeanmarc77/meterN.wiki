@@ -15,7 +15,7 @@ Check the 'How-to' page. And if you make an com.app for meterN, share your code 
 
 ## Can i assign a meter number to another one?
 You can decommission a meter, it allow to reassign a meter to another one.
-The detailled data of the last 2 days will be backuped and data will be removed in currently use csv for this meter.
+The detailled data of the last 2 days will be backuped and data will be removed in currently used csv for this meter.
 
 ## Did i plan to use a database like MySQL or SQLlite ?
 No, or at least not in a short future (months,years..). But, if it ever need more complicated statistics, i could consider a dB approach.
